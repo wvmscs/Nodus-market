@@ -48,9 +48,9 @@ Format 300×200 px, 25 fps, 20 s (500 images). Fond constant : #050914.
 | 426–450 | 17,04–18,00 s | Scintillement soutenu. Légère lueur or autour du texte (ombre portée diffuse #FFB347, 20 %). |
 | 451–475 | 18,04–19,00 s | La constellation centrale ralentit sa rotation. Préparation du fondu final. |
 
-## Phase 6 — Fermeture (19,0 s – 20,0 s, images 476–500)
+## Phase 6 — Fermeture (18,6 s – 20,0 s, images 466–500)
 
 | Image | Temps | Description |
 |-------|-------|-------------|
-| 476–487 | 19,00–19,48 s | Fondu au noir sur le dernier point lumineux central (qui pulse une dernière fois). |
-| 488–500 | 19,52–20,00 s | Sur le noir : « Constellatio Nodorum » en petit (12 px), italique discrète, cyan clair, centré sous le point. Fondu de sortie 0,5 s. |
+| 466–474 | 18,64–18,96 s | Fondu au noir rapide (0,4 s) sur le dernier point lumineux central (qui pulse une dernière fois). |
+| 475–500 | 19,00–20,00 s | Sur le noir : « Constellatio Nodorum » en petit (11 px), italique discrète, cyan clair, centré. Le texte reste **1 s plein écran** : fondu d'entrée 0,1 s, maintien, fondu de sortie 0,2 s. |
